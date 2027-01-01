@@ -56,7 +56,7 @@ export default function App() {
               </span>
             </div>
             <a
-              href="https://business-frameworks.vercel.app/"
+              href="https://nirmalya-panigrahi.github.io/Business-frameworks/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 px-4 py-2 rounded-lg transition text-indigo-600 hover:text-indigo-700 hover:bg-white/80"
